@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasil Destinos | Viagens Inesquecíveis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --azul: #0a3d62;
+            --verde: #27ae60;
+            --amarelo: #f1c40f;
+        }
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .bg-azul-profundo { background-color: var(--azul); }
+        .text-verde-tropical { color: var(--verde); }
+        .btn-amarelo { background-color: var(--amarelo); color: #0a3d62; transition: 0.3s; box-shadow: 0 4px 15px rgba(241, 196, 15, 0.4); }
+        .btn-amarelo:hover { background-color: #d4ac0d; transform: scale(1.03); }
+        .card-shadow { box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .pulse { animation: pulse-animation 2s infinite; }
+        @keyframes pulse-animation { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+        .gradient-overlay { background: linear-gradient(0deg, rgba(10,61,98,0.9) 0%, rgba(10,61,98,0) 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-bold text-[#0a3d62] flex items-center gap-2">
+                <span class="text-3xl">🌴</span> BRASIL DESTINOS
+            </div>
+            <nav class="hidden lg:flex gap-8 font-semibold text-sm uppercase text-gray-600">
+                <a href="#destinos" class="hover:text-[#27ae60] transition">Destinos</a>
+                <a href="#pacotes" class="hover:text-[#27ae60] transition">Promoções</a>
+                <a href="#hospedagem" class="hover:text-[#27ae60] transition">Hospedagens</a>
+                <a href="#rodoviario" class="hover:text-[#27ae60] transition">Passagens</a>
+            </nav>
+            <div class="hidden md:block relative">
+                <input type="text" placeholder="Para onde você quer viajar?" class="bg-gray-100 border-none rounded-full py-2 px-5 text-sm w-64 outline-none focus:ring-2 focus:ring-[#27ae60]">
+            </div>
+            <button class="lg:hidden text-2xl">☰</button>
+        </div>
+    </header>
+
+    <section class="relative h-[85vh] flex items-center justify-center text-center text-white overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?q=80&w=2000&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover brightness-75" alt="Rio de Janeiro">
+        <div class="relative z-10 px-4 max-w-4xl">
+            <span class="bg-[#27ae60] text-white px-4 py-1 rounded-full text-xs font-bold uppercase mb-4 inline-block">Ofertas de Verão 2026</span>
+            <h1 class="text-4xl md:text-7xl font-bold mb-6 leading-tight">Viaje pelo Brasil com preços imperdíveis 🌴✈️</h1>
+            <p class="text-lg md:text-2xl mb-8 font-light">Pacotes completos com até <span class="text-[#f1c40f] font-bold">60% de desconto</span> por tempo limitado.</p>
+            <a href="#pacotes" class="btn-amarelo pulse px-12 py-5 rounded-full font-bold text-lg uppercase tracking-widest inline-block">👉 VER PROMOÇÕES</a>
+        </div>
+    </section>
+
+    <div class="bg-[#0a3d62] py-4">
+        <div class="container mx-auto px-4 flex flex-wrap justify-center gap-6 md:gap-16 text-white text-xs md:text-sm font-bold uppercase tracking-wider">
+            <div class="flex items-center gap-2 text-[#f1c40f]">
+                <span>🔥 OFERTA POR TEMPO LIMITADO</span>
+                <span id="timer" class="bg-white text-red-600 px-2 py-1 rounded">14:59</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <span>📉 Últimas vagas disponíveis</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <span>⭐ Avaliação 4.9/5</span>
+            </div>
+        </div>
+    </div>
+
+    <section id="destinos" class="container mx-auto py-20 px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#0a3d62] mb-4">Destinos Desejados</h2>
+            <p class="text-gray-500">Explore as belezas naturais e culturais do nosso Brasil.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="relative rounded-2xl overflow-hidden h-96 group cursor-pointer shadow-lg">
+                <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 gradient-overlay flex flex-col justify-end p-6 text-white">
+                    <h3 class="text-xl font-bold">Rio de Janeiro</h3>
+                    <p class="text-xs opacity-80">Cristo Redentor, Praias e Vida Noturna</p>
+                </div>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden h-96 group cursor-pointer shadow-lg">
+                <img src="https://images.unsplash.com/photo-1583344155152-320d368e7ec9?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 gradient-overlay flex flex-col justify-end p-6 text-white">
+                    <h3 class="text-xl font-bold">Salvador</h3>
+                    <p class="text-xs opacity-80">Cultura histórica, Pelourinho e Praias</p>
+                </div>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden h-96 group cursor-pointer shadow-lg">
+                <img src="https://images.unsplash.com/photo-1606822472483-cc467e9f365d?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 gradient-overlay flex flex-col justify-end p-6 text-white">
+                    <h3 class="text-xl font-bold">Gramado</h3>
+                    <p class="text-xs opacity-80">Gastronomia e Passeios de Inverno</p>
+                </div>
+            </div>
+            <div class="relative rounded-2xl overflow-hidden h-96 group cursor-pointer shadow-lg">
+                <img src="https://images.unsplash.com/photo-1590234551375-399042a59a72?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 gradient-overlay flex flex-col justify-end p-6 text-white">
+                    <h3 class="text-xl font-bold">Fortaleza</h3>
+                    <p class="text-xs opacity-80">Praias paradisíacas e Buggy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pacotes" class="bg-gray-100 py-20 px-4">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#0a3d62] mb-4">Pacotes em Destaque ✈️</h2>
+                <p class="text-gray-500">Aproveite os melhores preços do mercado.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl overflow-hidden card-shadow flex flex-col">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1512753360424-766347953b0e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+                        <span class="absolute top-4 left-4 bg-[#27ae60] text-white px-3 py-1 rounded-full text-xs font-bold">MAIS VENDIDO</span>
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2">Rio de Janeiro (Casal) 💑</h3>
+                        <p class="text-sm text-gray-500 mb-4">5 dias / 4 noites - Tudo incluso</p>
+                        <ul class="text-sm space-y-2 mb-8 text-gray-600">
+                            <li>✈️ Passagem ida e volta (2 pessoas)</li>
+                            <li>🏨 Hotel 3 estrelas (Copacabana)</li>
+                            <li>🍽️ Café da manhã incluso</li>
+                            <li>🚐 Transfer aeroporto/hotel</li>
+                            <li>🕒 Ida: 08:30h | Volta: 18:45h</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <span class="text-gray-400 line-through text-sm">De: R$ 2.499,90</span>
+                            <div class="flex items-center gap-2 mb-6">
+                                <span class="text-4xl font-bold text-[#27ae60]">R$ 1.499,90</span>
+                                <span class="text-xs font-bold text-gray-400">/casal</span>
+                            </div>
+                            <a href="https://mpago.li/1z2cfvj" target="_blank" class="btn-amarelo block text-center w-full py-4 rounded-xl font-bold uppercase">RESERVAR PASSAGEM (CASAL)</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl overflow-hidden card-shadow flex flex-col border-2 border-transparent hover:border-[#27ae60] transition">
+                    <div class="relative h-64">
+                        <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2">Rio de Janeiro (Individual) 👤</h3>
+                        <p class="text-sm text-gray-500 mb-4">5 dias / 4 noites - Aventura Solo</p>
+                        <ul class="text-sm space-y-2 mb-8 text-gray-600">
+                            <li>✈️ Passagem ida e volta (1 pessoa)</li>
+                            <li>🏨 Hotel 3 estrelas (Copacabana)</li>
+                            <li>🍽️ Café da manhã incluso</li>
+                            <li>🚐 Transfer aeroporto/hotel</li>
+                            <li>🕒 Ida: 08:30h | Volta: 18:45h</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <span class="text-gray-400 line-through text-sm">De: R$ 1.299,90</span>
+                            <div class="flex items-center gap-2 mb-6">
+                                <span class="text-4xl font-bold text-[#27ae60]">R$ 799,90</span>
+                            </div>
+                            <a href="https://mpago.li/2K7rvgV" target="_blank" class="btn-amarelo block text-center w-full py-4 rounded-xl font-bold uppercase tracking-wider">RESERVAR PASSAGEM (INDIVIDUAL)</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rodoviario" class="container mx-auto py-20 px-4">
+        <div class="bg-white rounded-3xl p-8 md:p-12 card-shadow">
+            <h3 class="text-2xl font-bold mb-8 flex items-center gap-2 text-[#0a3d62]">🚌 Passagens Rodoviárias</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-10">
+                <input type="text" placeholder="Origem" class="w-full p-3 bg-gray-50 border rounded-xl outline-none focus:ring-2 focus:ring-[#27ae60]">
+                <input type="text" placeholder="Destino" class="w-full p-3 bg-gray-50 border rounded-xl outline-none focus:ring-2 focus:ring-[#27ae60]">
+                <input type="date" class="w-full p-3 bg-gray-50 border rounded-xl outline-none text-gray-500">
+                <button class="bg-[#0a3d62] text-white font-bold py-3 rounded-xl hover:bg-[#002138] transition">BUSCAR PASSAGEM</button>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm border-collapse">
+                    <thead>
+                        <tr class="bg-gray-50 text-gray-400 uppercase text-[10px] tracking-widest">
+                            <th class="p-4 border-b">Horário</th>
+                            <th class="p-4 border-b">Empresa</th>
+                            <th class="p-4 border-b text-right">Preço</th>
+                            <th class="p-4 border-b text-right">Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-600">
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="p-4">07:00 → 13:30</td>
+                            <td class="p-4 font-bold text-[#0a3d62]">Expresso Brasil</td>
+                            <td class="p-4 text-right font-bold text-[#27ae60]">R$ 149,90</td>
+                            <td class="p-4 text-right"><button class="bg-gray-100 text-gray-800 px-4 py-1 rounded-full font-bold text-xs hover:bg-[#f1c40f]">RESERVAR</button></td>
+                        </tr>
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="p-4">21:00 → 04:15</td>
+                            <td class="p-4 font-bold text-[#0a3d62]">Viação Sol</td>
+                            <td class="p-4 text-right font-bold text-[#27ae60]">R$ 119,00</td>
+                            <td class="p-4 text-right"><button class="bg-gray-100 text-gray-800 px-4 py-1 rounded-full font-bold text-xs hover:bg-[#f1c40f]">RESERVAR</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-white py-12 border-t">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex flex-wrap justify-center gap-8 opacity-40 grayscale hover:grayscale-0 transition duration-500">
+                <img src="https://img.icons8.com/color/96/000000/visa.png" class="h-12">
+                <img src="https://img.icons8.com/color/96/000000/mastercard.png" class="h-12">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Pix_logo.svg" class="h-12">
+                <img src="https://logodownload.org/wp-content/uploads/2021/03/mercadopago-logo-0.png" class="h-12">
+            </div>
+            <p class="mt-6 text-xs text-gray-400 uppercase tracking-widest font-bold flex items-center justify-center gap-2">
+                🔒 Compra 100% Protegida com Certificação SSL
+            </p>
+        </div>
+    </div>
+
+    <footer class="bg-[#0a3d62] text-white py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">BRASIL DESTINOS</h2>
+            <p class="text-gray-300 mb-10 max-w-lg mx-auto font-light">Realize sua viagem dos sonhos com os melhores preços do mercado brasileiro. Conforto, segurança e economia ✈️</p>
+            
+            <div class="flex justify-center gap-6 text-xs text-gray-400 mb-10">
+                <a href="#" class="hover:text-white transition">TERMOS DE USO</a>
+                <a href="#" class="hover:text-white transition">POLÍTICA DE PRIVACIDADE</a>
+                <a href="#" class="hover:text-white transition">CANCELAMENTO</a>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8">
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">© 2026 BRASIL DESTINOS - CNPJ 00.000.000/0001-00 - TODOS OS DIREITOS RESERVADOS</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition z-50">
+        <span class="text-2xl">💬</span>
+    </a>
+
+    <script>
+        // Contador Regressivo Simples (15 minutos)
+        let timeInSeconds = 15 * 60;
+        const timerElement = document.getElementById('timer');
+
+        function updateTimer() {
+            const minutes = Math.floor(timeInSeconds / 60);
+            const seconds = timeInSeconds % 60;
+            timerElement.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+            if (timeInSeconds > 0) timeInSeconds--;
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
